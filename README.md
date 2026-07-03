@@ -1,12 +1,12 @@
-# Du CRCI²NA vers CANOPE, Les mots du collectif
+# Du CRCI²NA vers CANOPE, les mots du collectif
 
 ![Canopée visualization](canopee.png)
 
 Participant sentiments emerge from a foliage of thematic keywords.
-A canopy-shaped wordcloud visualizing the collective voice of 8 ecological 
-transition workshops at [**CRCI2NA**](https://crci2na.univ-nantes.fr/) Cancer Institute,
-soon to be renamed **CANOPE**, *Expanding research to drive connection to living systems* 
-(Nantes, France).
+A canopy-shaped wordcloud visualizing the collective voice of ecological 
+transition workshops at [**CRCI2NA**](https://crci2na.univ-nantes.fr/) 
+cancer research institute of Nantes and Angers (France),
+soon to be renamed **CANOPE**, *Expanding research to drive connection to living systems*.
 
 #### Credits
 
