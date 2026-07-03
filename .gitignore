@@ -1,0 +1,6 @@
+temp_plots/
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
