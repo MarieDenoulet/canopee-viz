@@ -106,7 +106,7 @@ annot_text <- paste0(
     "thématiques abordés durant ces ateliers."
 )
 
-bottom_text <- "32 participant\u00B7e\u00B7s \u00B7 8 facilitateur\u00B7ice\u00B7s \u00B7 8 ateliers : 12 fiches actions produites"
+bottom_text <- "32 participant\u00B7e\u00B7s \u00B7 8 facilitateur\u00B7ice\u00B7s \u00B7 8 ateliers : 16 fiches actions produites"
 
 icon_gh <- "&#xf09b;"
 caption_text <- glue(
